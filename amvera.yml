@@ -3,6 +3,6 @@ meta:
   toolchain:
     name: docker
 build:
-  dockerfile: src/PcAssembly.Api/Dockerfile
+  dockerfile: src/PcShop.Api/Dockerfile
 run:
   containerPort: 8080
