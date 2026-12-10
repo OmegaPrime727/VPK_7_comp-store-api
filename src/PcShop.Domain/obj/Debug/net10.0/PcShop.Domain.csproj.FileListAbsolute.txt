@@ -1,0 +1,23 @@
+D:\Институт\4 курс\ВПК_7\VPK-7 Проект\Микросервис (Магазин комплектующих) Абрамов Семён\src\PcShop.Domain\bin\Debug\net10.0\PcShop.Domain.deps.json
+D:\Институт\4 курс\ВПК_7\VPK-7 Проект\Микросервис (Магазин комплектующих) Абрамов Семён\src\PcShop.Domain\bin\Debug\net10.0\PcShop.Domain.dll
+D:\Институт\4 курс\ВПК_7\VPK-7 Проект\Микросервис (Магазин комплектующих) Абрамов Семён\src\PcShop.Domain\bin\Debug\net10.0\PcShop.Domain.pdb
+D:\Институт\4 курс\ВПК_7\VPK-7 Проект\Микросервис (Магазин комплектующих) Абрамов Семён\src\PcShop.Domain\obj\Debug\net10.0\PcShop.Domain.GeneratedMSBuildEditorConfig.editorconfig
+D:\Институт\4 курс\ВПК_7\VPK-7 Проект\Микросервис (Магазин комплектующих) Абрамов Семён\src\PcShop.Domain\obj\Debug\net10.0\PcShop.Domain.AssemblyInfoInputs.cache
+D:\Институт\4 курс\ВПК_7\VPK-7 Проект\Микросервис (Магазин комплектующих) Абрамов Семён\src\PcShop.Domain\obj\Debug\net10.0\PcShop.Domain.AssemblyInfo.cs
+D:\Институт\4 курс\ВПК_7\VPK-7 Проект\Микросервис (Магазин комплектующих) Абрамов Семён\src\PcShop.Domain\obj\Debug\net10.0\PcShop.Domain.csproj.CoreCompileInputs.cache
+D:\Институт\4 курс\ВПК_7\VPK-7 Проект\Микросервис (Магазин комплектующих) Абрамов Семён\src\PcShop.Domain\obj\Debug\net10.0\PcShop.Domain.sourcelink.json
+D:\Институт\4 курс\ВПК_7\VPK-7 Проект\Микросервис (Магазин комплектующих) Абрамов Семён\src\PcShop.Domain\obj\Debug\net10.0\PcShop.Domain.dll
+D:\Институт\4 курс\ВПК_7\VPK-7 Проект\Микросервис (Магазин комплектующих) Абрамов Семён\src\PcShop.Domain\obj\Debug\net10.0\refint\PcShop.Domain.dll
+D:\Институт\4 курс\ВПК_7\VPK-7 Проект\Микросервис (Магазин комплектующих) Абрамов Семён\src\PcShop.Domain\obj\Debug\net10.0\PcShop.Domain.pdb
+D:\Институт\4 курс\ВПК_7\VPK-7 Проект\Микросервис (Магазин комплектующих) Абрамов Семён\src\PcShop.Domain\obj\Debug\net10.0\ref\PcShop.Domain.dll
+C:\юфу_7_семестр\ВПК-7\Проект\Микросервис (Магазин комплектующих) Абрамов Семён\src\PcShop.Domain\bin\Debug\net10.0\PcShop.Domain.deps.json
+C:\юфу_7_семестр\ВПК-7\Проект\Микросервис (Магазин комплектующих) Абрамов Семён\src\PcShop.Domain\bin\Debug\net10.0\PcShop.Domain.dll
+C:\юфу_7_семестр\ВПК-7\Проект\Микросервис (Магазин комплектующих) Абрамов Семён\src\PcShop.Domain\bin\Debug\net10.0\PcShop.Domain.pdb
+C:\юфу_7_семестр\ВПК-7\Проект\Микросервис (Магазин комплектующих) Абрамов Семён\src\PcShop.Domain\obj\Debug\net10.0\PcShop.Domain.GeneratedMSBuildEditorConfig.editorconfig
+C:\юфу_7_семестр\ВПК-7\Проект\Микросервис (Магазин комплектующих) Абрамов Семён\src\PcShop.Domain\obj\Debug\net10.0\PcShop.Domain.AssemblyInfoInputs.cache
+C:\юфу_7_семестр\ВПК-7\Проект\Микросервис (Магазин комплектующих) Абрамов Семён\src\PcShop.Domain\obj\Debug\net10.0\PcShop.Domain.AssemblyInfo.cs
+C:\юфу_7_семестр\ВПК-7\Проект\Микросервис (Магазин комплектующих) Абрамов Семён\src\PcShop.Domain\obj\Debug\net10.0\PcShop.Domain.csproj.CoreCompileInputs.cache
+C:\юфу_7_семестр\ВПК-7\Проект\Микросервис (Магазин комплектующих) Абрамов Семён\src\PcShop.Domain\obj\Debug\net10.0\PcShop.Domain.dll
+C:\юфу_7_семестр\ВПК-7\Проект\Микросервис (Магазин комплектующих) Абрамов Семён\src\PcShop.Domain\obj\Debug\net10.0\refint\PcShop.Domain.dll
+C:\юфу_7_семестр\ВПК-7\Проект\Микросервис (Магазин комплектующих) Абрамов Семён\src\PcShop.Domain\obj\Debug\net10.0\PcShop.Domain.pdb
+C:\юфу_7_семестр\ВПК-7\Проект\Микросервис (Магазин комплектующих) Абрамов Семён\src\PcShop.Domain\obj\Debug\net10.0\ref\PcShop.Domain.dll

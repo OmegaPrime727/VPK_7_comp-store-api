@@ -1,0 +1,87 @@
+D:\Институт\4 курс\ВПК_7\VPK-7 Проект\Микросервис (Магазин комплектующих) Абрамов Семён\src\PcShop.Api\bin\Debug\net10.0\appsettings.Development.json
+D:\Институт\4 курс\ВПК_7\VPK-7 Проект\Микросервис (Магазин комплектующих) Абрамов Семён\src\PcShop.Api\bin\Debug\net10.0\appsettings.json
+D:\Институт\4 курс\ВПК_7\VPK-7 Проект\Микросервис (Магазин комплектующих) Абрамов Семён\src\PcShop.Api\bin\Debug\net10.0\data\catalog.json
+D:\Институт\4 курс\ВПК_7\VPK-7 Проект\Микросервис (Магазин комплектующих) Абрамов Семён\src\PcShop.Api\bin\Debug\net10.0\PcShop.Api.staticwebassets.endpoints.json
+D:\Институт\4 курс\ВПК_7\VPK-7 Проект\Микросервис (Магазин комплектующих) Абрамов Семён\src\PcShop.Api\bin\Debug\net10.0\PcShop.Api.exe
+D:\Институт\4 курс\ВПК_7\VPK-7 Проект\Микросервис (Магазин комплектующих) Абрамов Семён\src\PcShop.Api\bin\Debug\net10.0\Microsoft.EntityFrameworkCore.dll
+D:\Институт\4 курс\ВПК_7\VPK-7 Проект\Микросервис (Магазин комплектующих) Абрамов Семён\src\PcShop.Api\bin\Debug\net10.0\Microsoft.EntityFrameworkCore.Abstractions.dll
+D:\Институт\4 курс\ВПК_7\VPK-7 Проект\Микросервис (Магазин комплектующих) Абрамов Семён\src\PcShop.Api\bin\Debug\net10.0\Microsoft.EntityFrameworkCore.Relational.dll
+D:\Институт\4 курс\ВПК_7\VPK-7 Проект\Микросервис (Магазин комплектующих) Абрамов Семён\src\PcShop.Api\bin\Debug\net10.0\Microsoft.OpenApi.dll
+D:\Институт\4 курс\ВПК_7\VPK-7 Проект\Микросервис (Магазин комплектующих) Абрамов Семён\src\PcShop.Api\bin\Debug\net10.0\Npgsql.dll
+D:\Институт\4 курс\ВПК_7\VPK-7 Проект\Микросервис (Магазин комплектующих) Абрамов Семён\src\PcShop.Api\bin\Debug\net10.0\Npgsql.EntityFrameworkCore.PostgreSQL.dll
+D:\Институт\4 курс\ВПК_7\VPK-7 Проект\Микросервис (Магазин комплектующих) Абрамов Семён\src\PcShop.Api\bin\Debug\net10.0\Swashbuckle.AspNetCore.Swagger.dll
+D:\Институт\4 курс\ВПК_7\VPK-7 Проект\Микросервис (Магазин комплектующих) Абрамов Семён\src\PcShop.Api\bin\Debug\net10.0\Swashbuckle.AspNetCore.SwaggerGen.dll
+D:\Институт\4 курс\ВПК_7\VPK-7 Проект\Микросервис (Магазин комплектующих) Абрамов Семён\src\PcShop.Api\bin\Debug\net10.0\Swashbuckle.AspNetCore.SwaggerUI.dll
+D:\Институт\4 курс\ВПК_7\VPK-7 Проект\Микросервис (Магазин комплектующих) Абрамов Семён\src\PcShop.Api\bin\Debug\net10.0\PcShop.Domain.dll
+D:\Институт\4 курс\ВПК_7\VPK-7 Проект\Микросервис (Магазин комплектующих) Абрамов Семён\src\PcShop.Api\bin\Debug\net10.0\PcShop.Domain.pdb
+D:\Институт\4 курс\ВПК_7\VPK-7 Проект\Микросервис (Магазин комплектующих) Абрамов Семён\src\PcShop.Api\obj\Debug\net10.0\PcShop.Api.csproj.AssemblyReference.cache
+D:\Институт\4 курс\ВПК_7\VPK-7 Проект\Микросервис (Магазин комплектующих) Абрамов Семён\src\PcShop.Api\obj\Debug\net10.0\rpswa.dswa.cache.json
+D:\Институт\4 курс\ВПК_7\VPK-7 Проект\Микросервис (Магазин комплектующих) Абрамов Семён\src\PcShop.Api\obj\Debug\net10.0\PcShop.Api.GeneratedMSBuildEditorConfig.editorconfig
+D:\Институт\4 курс\ВПК_7\VPK-7 Проект\Микросервис (Магазин комплектующих) Абрамов Семён\src\PcShop.Api\obj\Debug\net10.0\PcShop.Api.AssemblyInfoInputs.cache
+D:\Институт\4 курс\ВПК_7\VPK-7 Проект\Микросервис (Магазин комплектующих) Абрамов Семён\src\PcShop.Api\obj\Debug\net10.0\PcShop.Api.AssemblyInfo.cs
+D:\Институт\4 курс\ВПК_7\VPK-7 Проект\Микросервис (Магазин комплектующих) Абрамов Семён\src\PcShop.Api\obj\Debug\net10.0\PcShop.Api.csproj.CoreCompileInputs.cache
+D:\Институт\4 курс\ВПК_7\VPK-7 Проект\Микросервис (Магазин комплектующих) Абрамов Семён\src\PcShop.Api\obj\Debug\net10.0\PcShop.Api.MvcApplicationPartsAssemblyInfo.cs
+D:\Институт\4 курс\ВПК_7\VPK-7 Проект\Микросервис (Магазин комплектующих) Абрамов Семён\src\PcShop.Api\obj\Debug\net10.0\PcShop.Api.MvcApplicationPartsAssemblyInfo.cache
+D:\Институт\4 курс\ВПК_7\VPK-7 Проект\Микросервис (Магазин комплектующих) Абрамов Семён\src\PcShop.Api\obj\Debug\net10.0\PcShop.Api.sourcelink.json
+D:\Институт\4 курс\ВПК_7\VPK-7 Проект\Микросервис (Магазин комплектующих) Абрамов Семён\src\PcShop.Api\obj\Debug\net10.0\rjimswa.dswa.cache.json
+D:\Институт\4 курс\ВПК_7\VPK-7 Проект\Микросервис (Магазин комплектующих) Абрамов Семён\src\PcShop.Api\obj\Debug\net10.0\rjsmrazor.dswa.cache.json
+D:\Институт\4 курс\ВПК_7\VPK-7 Проект\Микросервис (Магазин комплектующих) Абрамов Семён\src\PcShop.Api\obj\Debug\net10.0\rjsmcshtml.dswa.cache.json
+D:\Институт\4 курс\ВПК_7\VPK-7 Проект\Микросервис (Магазин комплектующих) Абрамов Семён\src\PcShop.Api\obj\Debug\net10.0\scopedcss\bundle\PcShop.Api.styles.css
+D:\Институт\4 курс\ВПК_7\VPK-7 Проект\Микросервис (Магазин комплектующих) Абрамов Семён\src\PcShop.Api\obj\Debug\net10.0\staticwebassets.build.json
+D:\Институт\4 курс\ВПК_7\VPK-7 Проект\Микросервис (Магазин комплектующих) Абрамов Семён\src\PcShop.Api\obj\Debug\net10.0\staticwebassets.build.json.cache
+D:\Институт\4 курс\ВПК_7\VPK-7 Проект\Микросервис (Магазин комплектующих) Абрамов Семён\src\PcShop.Api\obj\Debug\net10.0\staticwebassets.development.json
+D:\Институт\4 курс\ВПК_7\VPK-7 Проект\Микросервис (Магазин комплектующих) Абрамов Семён\src\PcShop.Api\obj\Debug\net10.0\staticwebassets.build.endpoints.json
+D:\Институт\4 курс\ВПК_7\VPK-7 Проект\Микросервис (Магазин комплектующих) Абрамов Семён\src\PcShop.Api\obj\Debug\net10.0\swae.build.ex.cache
+D:\Институт\4 курс\ВПК_7\VPK-7 Проект\Микросервис (Магазин комплектующих) Абрамов Семён\src\PcShop.Api\obj\Debug\net10.0\PcShop.Api.csproj.Up2Date
+D:\Институт\4 курс\ВПК_7\VPK-7 Проект\Микросервис (Магазин комплектующих) Абрамов Семён\src\PcShop.Api\obj\Debug\net10.0\PcShop.Api.dll
+D:\Институт\4 курс\ВПК_7\VPK-7 Проект\Микросервис (Магазин комплектующих) Абрамов Семён\src\PcShop.Api\obj\Debug\net10.0\refint\PcShop.Api.dll
+D:\Институт\4 курс\ВПК_7\VPK-7 Проект\Микросервис (Магазин комплектующих) Абрамов Семён\src\PcShop.Api\obj\Debug\net10.0\PcShop.Api.pdb
+D:\Институт\4 курс\ВПК_7\VPK-7 Проект\Микросервис (Магазин комплектующих) Абрамов Семён\src\PcShop.Api\bin\Debug\net10.0\PcShop.Api.deps.json
+D:\Институт\4 курс\ВПК_7\VPK-7 Проект\Микросервис (Магазин комплектующих) Абрамов Семён\src\PcShop.Api\bin\Debug\net10.0\PcShop.Api.runtimeconfig.json
+D:\Институт\4 курс\ВПК_7\VPK-7 Проект\Микросервис (Магазин комплектующих) Абрамов Семён\src\PcShop.Api\bin\Debug\net10.0\PcShop.Api.dll
+D:\Институт\4 курс\ВПК_7\VPK-7 Проект\Микросервис (Магазин комплектующих) Абрамов Семён\src\PcShop.Api\bin\Debug\net10.0\PcShop.Api.pdb
+D:\Институт\4 курс\ВПК_7\VPK-7 Проект\Микросервис (Магазин комплектующих) Абрамов Семён\src\PcShop.Api\obj\Debug\net10.0\PcShop.Api.genruntimeconfig.cache
+D:\Институт\4 курс\ВПК_7\VPK-7 Проект\Микросервис (Магазин комплектующих) Абрамов Семён\src\PcShop.Api\obj\Debug\net10.0\ref\PcShop.Api.dll
+C:\юфу_7_семестр\ВПК-7\Проект\Микросервис (Магазин комплектующих) Абрамов Семён\src\PcShop.Api\bin\Debug\net10.0\appsettings.Development.json
+C:\юфу_7_семестр\ВПК-7\Проект\Микросервис (Магазин комплектующих) Абрамов Семён\src\PcShop.Api\bin\Debug\net10.0\appsettings.json
+C:\юфу_7_семестр\ВПК-7\Проект\Микросервис (Магазин комплектующих) Абрамов Семён\src\PcShop.Api\bin\Debug\net10.0\data\catalog.json
+C:\юфу_7_семестр\ВПК-7\Проект\Микросервис (Магазин комплектующих) Абрамов Семён\src\PcShop.Api\bin\Debug\net10.0\PcShop.Api.staticwebassets.endpoints.json
+C:\юфу_7_семестр\ВПК-7\Проект\Микросервис (Магазин комплектующих) Абрамов Семён\src\PcShop.Api\bin\Debug\net10.0\PcShop.Api.exe
+C:\юфу_7_семестр\ВПК-7\Проект\Микросервис (Магазин комплектующих) Абрамов Семён\src\PcShop.Api\bin\Debug\net10.0\PcShop.Api.deps.json
+C:\юфу_7_семестр\ВПК-7\Проект\Микросервис (Магазин комплектующих) Абрамов Семён\src\PcShop.Api\bin\Debug\net10.0\PcShop.Api.runtimeconfig.json
+C:\юфу_7_семестр\ВПК-7\Проект\Микросервис (Магазин комплектующих) Абрамов Семён\src\PcShop.Api\bin\Debug\net10.0\PcShop.Api.dll
+C:\юфу_7_семестр\ВПК-7\Проект\Микросервис (Магазин комплектующих) Абрамов Семён\src\PcShop.Api\bin\Debug\net10.0\PcShop.Api.pdb
+C:\юфу_7_семестр\ВПК-7\Проект\Микросервис (Магазин комплектующих) Абрамов Семён\src\PcShop.Api\bin\Debug\net10.0\Microsoft.EntityFrameworkCore.dll
+C:\юфу_7_семестр\ВПК-7\Проект\Микросервис (Магазин комплектующих) Абрамов Семён\src\PcShop.Api\bin\Debug\net10.0\Microsoft.EntityFrameworkCore.Abstractions.dll
+C:\юфу_7_семестр\ВПК-7\Проект\Микросервис (Магазин комплектующих) Абрамов Семён\src\PcShop.Api\bin\Debug\net10.0\Microsoft.EntityFrameworkCore.Relational.dll
+C:\юфу_7_семестр\ВПК-7\Проект\Микросервис (Магазин комплектующих) Абрамов Семён\src\PcShop.Api\bin\Debug\net10.0\Microsoft.OpenApi.dll
+C:\юфу_7_семестр\ВПК-7\Проект\Микросервис (Магазин комплектующих) Абрамов Семён\src\PcShop.Api\bin\Debug\net10.0\Npgsql.dll
+C:\юфу_7_семестр\ВПК-7\Проект\Микросервис (Магазин комплектующих) Абрамов Семён\src\PcShop.Api\bin\Debug\net10.0\Npgsql.EntityFrameworkCore.PostgreSQL.dll
+C:\юфу_7_семестр\ВПК-7\Проект\Микросервис (Магазин комплектующих) Абрамов Семён\src\PcShop.Api\bin\Debug\net10.0\Swashbuckle.AspNetCore.Swagger.dll
+C:\юфу_7_семестр\ВПК-7\Проект\Микросервис (Магазин комплектующих) Абрамов Семён\src\PcShop.Api\bin\Debug\net10.0\Swashbuckle.AspNetCore.SwaggerGen.dll
+C:\юфу_7_семестр\ВПК-7\Проект\Микросервис (Магазин комплектующих) Абрамов Семён\src\PcShop.Api\bin\Debug\net10.0\Swashbuckle.AspNetCore.SwaggerUI.dll
+C:\юфу_7_семестр\ВПК-7\Проект\Микросервис (Магазин комплектующих) Абрамов Семён\src\PcShop.Api\bin\Debug\net10.0\PcShop.Domain.dll
+C:\юфу_7_семестр\ВПК-7\Проект\Микросервис (Магазин комплектующих) Абрамов Семён\src\PcShop.Api\bin\Debug\net10.0\PcShop.Domain.pdb
+C:\юфу_7_семестр\ВПК-7\Проект\Микросервис (Магазин комплектующих) Абрамов Семён\src\PcShop.Api\obj\Debug\net10.0\PcShop.Api.csproj.AssemblyReference.cache
+C:\юфу_7_семестр\ВПК-7\Проект\Микросервис (Магазин комплектующих) Абрамов Семён\src\PcShop.Api\obj\Debug\net10.0\rpswa.dswa.cache.json
+C:\юфу_7_семестр\ВПК-7\Проект\Микросервис (Магазин комплектующих) Абрамов Семён\src\PcShop.Api\obj\Debug\net10.0\PcShop.Api.GeneratedMSBuildEditorConfig.editorconfig
+C:\юфу_7_семестр\ВПК-7\Проект\Микросервис (Магазин комплектующих) Абрамов Семён\src\PcShop.Api\obj\Debug\net10.0\PcShop.Api.AssemblyInfoInputs.cache
+C:\юфу_7_семестр\ВПК-7\Проект\Микросервис (Магазин комплектующих) Абрамов Семён\src\PcShop.Api\obj\Debug\net10.0\PcShop.Api.AssemblyInfo.cs
+C:\юфу_7_семестр\ВПК-7\Проект\Микросервис (Магазин комплектующих) Абрамов Семён\src\PcShop.Api\obj\Debug\net10.0\PcShop.Api.csproj.CoreCompileInputs.cache
+C:\юфу_7_семестр\ВПК-7\Проект\Микросервис (Магазин комплектующих) Абрамов Семён\src\PcShop.Api\obj\Debug\net10.0\PcShop.Api.MvcApplicationPartsAssemblyInfo.cs
+C:\юфу_7_семестр\ВПК-7\Проект\Микросервис (Магазин комплектующих) Абрамов Семён\src\PcShop.Api\obj\Debug\net10.0\PcShop.Api.MvcApplicationPartsAssemblyInfo.cache
+C:\юфу_7_семестр\ВПК-7\Проект\Микросервис (Магазин комплектующих) Абрамов Семён\src\PcShop.Api\obj\Debug\net10.0\rjimswa.dswa.cache.json
+C:\юфу_7_семестр\ВПК-7\Проект\Микросервис (Магазин комплектующих) Абрамов Семён\src\PcShop.Api\obj\Debug\net10.0\rjsmrazor.dswa.cache.json
+C:\юфу_7_семестр\ВПК-7\Проект\Микросервис (Магазин комплектующих) Абрамов Семён\src\PcShop.Api\obj\Debug\net10.0\rjsmcshtml.dswa.cache.json
+C:\юфу_7_семестр\ВПК-7\Проект\Микросервис (Магазин комплектующих) Абрамов Семён\src\PcShop.Api\obj\Debug\net10.0\scopedcss\bundle\PcShop.Api.styles.css
+C:\юфу_7_семестр\ВПК-7\Проект\Микросервис (Магазин комплектующих) Абрамов Семён\src\PcShop.Api\obj\Debug\net10.0\staticwebassets.build.json
+C:\юфу_7_семестр\ВПК-7\Проект\Микросервис (Магазин комплектующих) Абрамов Семён\src\PcShop.Api\obj\Debug\net10.0\staticwebassets.build.json.cache
+C:\юфу_7_семестр\ВПК-7\Проект\Микросервис (Магазин комплектующих) Абрамов Семён\src\PcShop.Api\obj\Debug\net10.0\staticwebassets.development.json
+C:\юфу_7_семестр\ВПК-7\Проект\Микросервис (Магазин комплектующих) Абрамов Семён\src\PcShop.Api\obj\Debug\net10.0\staticwebassets.build.endpoints.json
+C:\юфу_7_семестр\ВПК-7\Проект\Микросервис (Магазин комплектующих) Абрамов Семён\src\PcShop.Api\obj\Debug\net10.0\swae.build.ex.cache
+C:\юфу_7_семестр\ВПК-7\Проект\Микросервис (Магазин комплектующих) Абрамов Семён\src\PcShop.Api\obj\Debug\net10.0\PcShop.Api.csproj.Up2Date
+C:\юфу_7_семестр\ВПК-7\Проект\Микросервис (Магазин комплектующих) Абрамов Семён\src\PcShop.Api\obj\Debug\net10.0\PcShop.Api.dll
+C:\юфу_7_семестр\ВПК-7\Проект\Микросервис (Магазин комплектующих) Абрамов Семён\src\PcShop.Api\obj\Debug\net10.0\refint\PcShop.Api.dll
+C:\юфу_7_семестр\ВПК-7\Проект\Микросервис (Магазин комплектующих) Абрамов Семён\src\PcShop.Api\obj\Debug\net10.0\PcShop.Api.pdb
+C:\юфу_7_семестр\ВПК-7\Проект\Микросервис (Магазин комплектующих) Абрамов Семён\src\PcShop.Api\obj\Debug\net10.0\PcShop.Api.genruntimeconfig.cache
+C:\юфу_7_семестр\ВПК-7\Проект\Микросервис (Магазин комплектующих) Абрамов Семён\src\PcShop.Api\obj\Debug\net10.0\ref\PcShop.Api.dll
